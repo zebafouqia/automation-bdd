@@ -1,0 +1,28 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Eclipse
+.settings/
+.project
+.classpath
+*.launch
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports / screenshots
+/cucumber-reports/
+/target/
+/StepFailureScreenshots/
+/target/Screenshot/
+/reports/
